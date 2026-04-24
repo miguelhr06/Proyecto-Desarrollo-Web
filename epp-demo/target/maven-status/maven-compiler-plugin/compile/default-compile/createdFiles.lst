@@ -1,0 +1,16 @@
+com\utp\demo\controller\LenteController.class
+com\utp\demo\controller\CascoController.class
+com\utp\demo\controller\GuanteController.class
+com\utp\demo\model\Zapato.class
+com\utp\demo\controller\ZapatoController.class
+com\utp\demo\model\Casco.class
+com\utp\demo\model\Mascarilla.class
+com\utp\demo\service\GuanteService.class
+com\utp\demo\controller\MascarillaController.class
+com\utp\demo\DemoApplication.class
+com\utp\demo\model\Guante.class
+com\utp\demo\model\Lente.class
+com\utp\demo\service\CascoService.class
+com\utp\demo\service\LenteService.class
+com\utp\demo\service\ZapatoService.class
+com\utp\demo\service\MascarillaService.class
